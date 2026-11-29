@@ -7,6 +7,11 @@
 [![Code size](https://img.shields.io/github/languages/code-size/dupontcyborg/compress-utils)](https://github.com/dupontcyborg/compress-utils)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dupontcyborg/compress-utils/main/docs/images/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/dupontcyborg/compress-utils/main/docs/images/logo-light.svg" alt="compress-utils" width="400">
+</picture>
+
 A unified, high-performance interface for eight compression algorithms — **Zstandard, Brotli, zlib, bzip2, LZ4, XZ/LZMA, Snappy, gzip** — exposed identically across multiple languages and hardened for [untrusted input](#untrusted-input).
 
 ```

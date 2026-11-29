@@ -5,6 +5,11 @@
 [![Go build](https://img.shields.io/github/actions/workflow/status/dupontcyborg/compress-utils/build_and_test_go.yml?label=go)](https://github.com/dupontcyborg/compress-utils/actions/workflows/build_and_test_go.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dupontcyborg/compress-utils/main/docs/images/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/dupontcyborg/compress-utils/main/docs/images/logo-light.svg" alt="compress-utils" width="400">
+</picture>
+
 One API for Zstandard, Brotli, zlib, gzip, bzip2, LZ4, XZ/LZMA and Snappy, plus raw DEFLATE, LZ4 blocks and LZO decoding, with gzip and zlib faster than the Go standard library at every level, compressing and decompressing. Builds from bundled C sources with just a C compiler, no system libraries, all backed by one C core.
 
 ## Installation

@@ -312,9 +312,16 @@ STATIC_VERSION_BADGE_RE = re.compile(r"img\.shields\.io/badge/(?:version|v|relea
 
 def check_header_and_footer(rel: str, lines: list[str], problems: list[str]) -> None:
     head = lines[:20]
+    in_logo = False
     for i, line in enumerate(head):
-        if re.match(r'^\s*(<p\b|<img\b|<div\b)', line):
+        # The logo is the one allowed HTML in the header: a <picture> block, so
+        # registries that strip <picture> still show the <img> fallback.
+        if re.match(r'^\s*<picture\b', line):
+            in_logo = True
+        if not in_logo and re.match(r'^\s*(<p\b|<img\b|<div\b)', line):
             problems.append(f"{rel}:{i + 1}: use markdown badges, not HTML, in the header")
+        if re.match(r'^\s*</picture>', line):
+            in_logo = False
     text = "\n".join(head)
     if not re.search(r"\[!\[License", text):
         problems.append(f"{rel}: header is missing the license badge")
