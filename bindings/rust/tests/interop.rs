@@ -33,7 +33,7 @@ fn zstd_outbound_ruzstd() {
     }
     for data in samples() {
         let packed = compress(Algorithm::Zstd, &data, 6).unwrap();
-        let mut dec = ruzstd::StreamingDecoder::new(&packed[..]).expect("ruzstd init");
+        let mut dec = ruzstd::decoding::StreamingDecoder::new(&packed[..]).expect("ruzstd init");
         let mut out = Vec::new();
         dec.read_to_end(&mut out).expect("ruzstd decode our zstd");
         assert_eq!(
