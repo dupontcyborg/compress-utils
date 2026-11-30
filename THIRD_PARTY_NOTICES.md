@@ -6,7 +6,7 @@ Pinned versions are recorded in `third_party/manifest.json` and `third_party/VEN
 
 ## Zstandard (zstd)
 
-- **Source**: https://github.com/facebook/zstd at `v1.5.7` (`third_party/zstd/`)
+- **Source**: https://github.com/facebook/zstd at `v1.6.0` (`third_party/zstd/`)
 - **License**: BSD-3-Clause
 - **Note**: zstd is dual-licensed; compress-utils uses it under the BSD license.
 
