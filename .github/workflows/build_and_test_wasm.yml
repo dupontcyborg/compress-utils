@@ -21,6 +21,8 @@ on:
       - "src/**"
       - "algorithms/**"
       - "include/compress_utils.h"
+      - "third_party/**"
+      - "codec-versions.json"
       - "cmake/toolchains/zig-wasm.cmake"
       - ".github/workflows/build_and_test_wasm.yml"
   workflow_dispatch:
