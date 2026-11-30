@@ -334,8 +334,8 @@
         "lib/decompress/zstd_decompress.c",
         "lib/decompress/zstd_decompress_block.c"
       ],
-      "tag": "v1.5.7",
-      "tree_sha256": "59d256f4d9b9c95ceab2048768d58a85c2aeaed5114160a6d2ad2a8d1474f9ed",
+      "tag": "v1.6.0",
+      "tree_sha256": "313e0c30eee2bafe64d7b9a7349a169517220249b085bcee14f76b449b47459f",
       "url": "https://github.com/facebook/zstd.git"
     }
   }
