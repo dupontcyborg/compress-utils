@@ -18,13 +18,6 @@ One safe Rust API for Zstandard, Brotli, zlib, gzip, bzip2, LZ4, XZ/LZMA and Sna
 cargo add compress-utils
 ```
 
-or in `Cargo.toml`:
-
-```toml
-[dependencies]
-compress-utils = "0.11"
-```
-
 Needs Rust 1.71 or later and a C/C++ compiler (`gcc`, `clang` or MSVC); the bundled C sources are compiled by the crate's build script, so it works offline and on docs.rs, and the result is cached by Cargo. Tested on Linux, macOS and Windows.
 
 ## Quick start
