@@ -193,7 +193,7 @@ jobs:
             -DCMAKE_BUILD_TYPE=Release
           cmake --build build-wasm --target compress_utils_wasm -j
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: "22" }
 
       - name: Compile TypeScript
