@@ -126,7 +126,7 @@ jobs:
         working-directory: bindings/wasm
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: wasm-artifacts
           # Artifact contains the full publish-ready dist/, not just
@@ -192,7 +192,7 @@ jobs:
         working-directory: bindings/wasm
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: wasm-artifacts
           path: bindings/wasm/dist/
@@ -241,7 +241,7 @@ jobs:
         working-directory: bindings/wasm
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: wasm-artifacts
           path: bindings/wasm/dist/
