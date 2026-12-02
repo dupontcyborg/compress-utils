@@ -64,7 +64,7 @@ jobs:
         run: ctest --test-dir build-fuzz --output-on-failure -R "fuzz_(roundtrip_)?regressions"
 
       - name: Restore fuzz corpus
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: fuzz-corpus
           key: fuzz-corpus-${{ github.run_id }}
@@ -115,7 +115,7 @@ jobs:
 
       - name: Save fuzz corpus
         if: github.event_name != 'pull_request' && !cancelled() && hashFiles('fuzz-corpus/**') != ''
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: fuzz-corpus
           key: fuzz-corpus-${{ github.run_id }}
