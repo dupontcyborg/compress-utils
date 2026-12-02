@@ -50,7 +50,7 @@ jobs:
         working-directory: bindings/wasm
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: "22" }
       # `npm install` rather than `npm ci`: Biome's per-platform optional
       # native deps (@biomejs/cli-linux-*, @emnapi/*) often aren't fully
@@ -93,7 +93,7 @@ jobs:
       # complete publish-ready dist/ — every downstream job (Node, Bun,
       # Deno, Playwright) consumes the same prebuilt output instead of
       # each rebuilding TS in its own environment.
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: "22" }
 
       - name: Compile TypeScript
@@ -135,15 +135,15 @@ jobs:
 
       - name: Setup Node 20
         if: matrix.runtime == 'node-20'
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with: { node-version: "20" }
       - name: Setup Node 22
         if: matrix.runtime == 'node-22'
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with: { node-version: "22" }
       - name: Setup Node 24
         if: matrix.runtime == 'node-24'
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with: { node-version: "24" }
       - name: Setup Bun
         if: matrix.runtime == 'bun'
@@ -197,7 +197,7 @@ jobs:
           name: wasm-artifacts
           path: bindings/wasm/dist/
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: "22" }
 
       - run: npm install
@@ -246,7 +246,7 @@ jobs:
           name: wasm-artifacts
           path: bindings/wasm/dist/
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
           registry-url: "https://registry.npmjs.org"
