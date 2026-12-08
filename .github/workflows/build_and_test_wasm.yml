@@ -293,7 +293,7 @@ jobs:
 
       - name: Attach to GitHub Release
         if: github.ref_type == 'tag'
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: bindings/wasm/compress-utils-wasm-${{ env.RELEASE_VERSION }}.tar.gz
           fail_on_unmatched_files: true
